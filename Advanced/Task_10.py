@@ -1,8 +1,12 @@
-from datetime import datetime, timedelta
-import os, re
+
+import os
+import re
+from datetime import datetime, date
 
 path = "D:/Python Program/23rd_Dec/Advanced/Task_10"
 
-for filename in os.listdir(path):
-    file_path = os.path.join(path, filename)
-    print(filename)
+
+for root, dirs, files in os.walk(path):
+    for name in files:
+        print(name)
+
